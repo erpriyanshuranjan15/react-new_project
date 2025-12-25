@@ -1,0 +1,107 @@
+/* GLOBAL FIX */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  overflow-x: hidden;
+}
+
+/* HEADING SECTION */
+.heading123 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: white;
+  background-color: black;
+  font-size: 32px;
+  font-weight: 700;
+  padding: 20px 80px;
+}
+
+.head1,
+.head2 {
+  position: relative;
+  top: 2px;
+}
+
+/* BUTTONS */
+.heading123 button {
+  background-color: black;
+  color: white;
+  border: 1px solid white;
+  border-radius: 999px;
+  height: 45px;
+  width: 170px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.heading123 button:hover {
+  background-color: yellow;
+  color: black;
+}
+
+/* CATEGORY SECTION */
+.CATEGORIES {
+  width: 100%;
+  background-color: black;
+  padding: 40px 80px;
+}
+
+/* SLIDER IMAGE ALIGNMENT */
+.slick-slide {
+  display: flex !important;
+  justify-content: center;
+}
+
+.slick-slide img {
+  height: 250px;
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+
+.slick-slide img:hover {
+  transform: scale(1.05);
+}
+
+/* SLIDER ARROWS */
+.slick-prev,
+.slick-next {
+  width: 45px;
+  height: 45px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.slick-prev {
+  left: -55px;
+}
+
+.slick-next {
+  right: -55px;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  font-size: 20px;
+  color: white;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .heading123 {
+    flex-wrap: wrap;
+    font-size: 24px;
+    padding: 20px;
+  }
+
+  .CATEGORIES {
+    padding: 20px;
+  }
+}
